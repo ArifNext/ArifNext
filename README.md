@@ -19,8 +19,8 @@ Flutter developer from Bangladesh, currently living in Oman. I build mobile apps
 
 ## 📫 Contact
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: your-email@gmail.com
+- GitHub: [@your-username](https://github.com/ArifNext)
+- Email:arifabir199@gmail.com
 - LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
 
 ## 📊 GitHub Stats
